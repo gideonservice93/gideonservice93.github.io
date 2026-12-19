@@ -1,0 +1,6 @@
+---
+title: "Recessed Lighting: Planning Cans for a Room"
+---
+# Recessed Lighting: Planning Cans for a Room
+
+<p>Recessed lights give a clean look, but good planning makes the difference.</p><h2>Pick the purpose</h2><p>Decide if you want general light, task light or accent light.</p><h2>Spacing</h2><p>Lights too close can look busy. Too far apart leave dark spots. An electrician can plan spacing for the room.</p><h2>Insulated ceilings</h2><p>Fixtures in insulated ceilings must be rated for it.</p><h2>Dimmers and bulbs</h2><p>Choose LED bulbs that work with your dimmer to avoid flicker.</p><h2>Wiring and switches</h2><p>New lights may need new wiring and switch locations.</p><h2>Can recessed lights go in any ceiling?</h2><p>Most ceilings can take them, but access and insulation matter. A quick look will tell.</p><h2>About Gideon Electric</h2><p>Gideon Electric is a licensed Arizona electrical contractor serving the Phoenix area. Electrical work can be dangerous, so when in doubt, turn off the power and call a licensed pro.</p><p>Planning new lighting? Gideon Electric can help. Visit gideonservicecompany.com to request an estimate.</p><p><a href="https://www.gideonservicecompany.com/electrical-services/recessed-lighting/">gideonservicecompany.com</a> | <a href="https://www.gideonservicecompany.com/contact-us/">Request service</a></p>
